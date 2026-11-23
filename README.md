@@ -36,7 +36,7 @@ Each lab write-up follows the same structure: **Objective â†’ Platform & date â†
 | Practice exams | Exam 1 (50 Qs) + Exam 2 (75 Qs) + mistake review |
 | SOC alerts | **14/90** on LetsDefend |
 | LetsDefend | Cyber Kill Chain complete; Phishing Expert complete; Web Attack Investigator path complete (28 October 2026); MITRE ATT&CK in progress |
-| TryHackMe | SOC Level 1 path in progress (latest: Windows Event Logs EVTX, 15 November 2026) |
+| TryHackMe | SOC Level 1 path in progress (latest: Unified Kill Chain, 17 November 2026) |
 | Anki | **100** cards |
 
 ---
@@ -90,6 +90,7 @@ Each lab write-up follows the same structure: **Objective â†’ Platform & date â†
 | 2026-11-09 | TryHackMe | [Network Traffic Basics](labs/tryhackme/2026-11-09-network-traffic-basics.md) | Wireshark, DNS, NetFlow, IPFIX, packet capture |
 | 2026-11-11 | TryHackMe | [Alert Triage With Splunk](labs/tryhackme/2026-11-11-alert-triage-with-splunk.md) | Splunk, SIEM, alert triage, Hydra, web shell |
 | 2026-11-15 | TryHackMe | [Windows Event Logs (EVTX / XPath)](labs/tryhackme/2026-11-15-windows-event-logs-evtx.md) | Windows Event Logs, EVTX, XPath, PowerShell |
+| 2026-11-17 | TryHackMe | [Unified Kill Chain](labs/tryhackme/2026-11-17-unified-kill-chain.md) | Unified Kill Chain, attack lifecycle, CIA Triad |
 
 ---
 
