@@ -91,6 +91,9 @@ Each lab write-up follows the same structure: **Objective â†’ Platform & date â†
 | 2026-11-11 | TryHackMe | [Alert Triage With Splunk](labs/tryhackme/2026-11-11-alert-triage-with-splunk.md) | Splunk, SIEM, alert triage, Hydra, web shell |
 | 2026-11-15 | TryHackMe | [Windows Event Logs (EVTX / XPath)](labs/tryhackme/2026-11-15-windows-event-logs-evtx.md) | Windows Event Logs, EVTX, XPath, PowerShell |
 | 2026-11-17 | TryHackMe | [Unified Kill Chain](labs/tryhackme/2026-11-17-unified-kill-chain.md) | Unified Kill Chain, attack lifecycle, CIA Triad |
+| 2026-11-24 | TryHackMe | [Detecting Web Attacks](labs/tryhackme/2026-11-24-detecting-web-attacks.md) | Web logs, PCAP, SQLi, Hydra, WAF |
+| 2026-11-25 | CyberDefenders | [Web Investigation: SQLi (in progress)](labs/cyberdefenders/2026-11-25-web-investigation-sqli-home-lab.md) | Wireshark, SQL injection, attack timeline |
+| 2026-11-27 | TryHackMe | [Wireshark: The Basics](labs/tryhackme/2026-11-27-wireshark-the-basics.md) | Wireshark, display filters, TCP/HTTP streams |
 
 ---
 
