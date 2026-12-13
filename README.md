@@ -1,9 +1,9 @@
 # 30-Week SOC Analyst Journey
 
 **Goal:** land my first SOC Analyst (Level 1) role by January 2027  
-**Location:** Italy | **Start date:** August 2026
+**Location:** Finale Ligure, Italy | **Start date:** August 2026
 
-I'm Umair Ahmed, an aspiring SOC Analyst currently studying for **CompTIA Security+ (SY0-701)**. This repository documents my 30-week journey in public: hands-on lab write-ups from TryHackMe, LetsDefend and my Splunk home lab, plus weekly progress logs.
+I'm Umair Ahmed, a Junior SOC Analyst in training based in Finale Ligure, Italy, currently preparing for **CompTIA Security+ (SY0-701)** (in preparation, not yet passed). I hold an Italian B1 certificate. This repository documents my 30-week journey in public: hands-on lab write-ups from TryHackMe, LetsDefend and my Splunk home lab, plus weekly progress logs. Tools I work with include Splunk, Elastic, Wireshark, and SIEM / Windows log analysis.
 
 ---
 
@@ -27,7 +27,7 @@ Each lab write-up follows the same structure: **Objective → Platform & date �
 
 ---
 
-## 📊 Current status (last weekly log: Week 3, 27 September 2026)
+## 📊 Current status (updated 13 December 2026; last weekly log: Week 3, 27 September 2026)
 
 | Metric | Progress |
 |--------|----------|
@@ -36,8 +36,9 @@ Each lab write-up follows the same structure: **Objective → Platform & date �
 | Practice exams | Exam 1 (50 Qs) + Exam 2 (75 Qs) + mistake review |
 | SOC alerts | **14/90** on LetsDefend |
 | LetsDefend | Cyber Kill Chain complete; Phishing Expert complete; Web Attack Investigator path complete (28 October 2026); MITRE ATT&CK in progress |
-| TryHackMe | SOC Level 1 path in progress (latest: Unified Kill Chain, 17 November 2026) |
+| TryHackMe | SOC Level 1 path in progress; latest labs: Advent of Cyber 2026 Days 1-3 and Blue (December 2026), Wireshark: The Basics (27 November 2026) |
 | Anki | **100** cards |
+| Lab write-ups | **53** total (TryHackMe 38, LetsDefend 9, Splunk home lab 3, CyberDefenders 2, notes 1), plus 6 Splunk SPL detections in `detections/` |
 
 ---
 
@@ -94,6 +95,10 @@ Each lab write-up follows the same structure: **Objective → Platform & date �
 | 2026-11-24 | TryHackMe | [Detecting Web Attacks](labs/tryhackme/2026-11-24-detecting-web-attacks.md) | Web logs, PCAP, SQLi, Hydra, WAF |
 | 2026-11-25 | CyberDefenders | [Web Investigation: SQLi (in progress)](labs/cyberdefenders/2026-11-25-web-investigation-sqli-home-lab.md) | Wireshark, SQL injection, attack timeline |
 | 2026-11-27 | TryHackMe | [Wireshark: The Basics](labs/tryhackme/2026-11-27-wireshark-the-basics.md) | Wireshark, display filters, TCP/HTTP streams |
+| 2026-12 | TryHackMe | [Advent of Cyber 2026 - Day 1: Linux CLI](labs/tryhackme/2026-12-advent-of-cyber-2026-day-1.md) | Linux CLI, permissions, SSH |
+| 2026-12 | TryHackMe | [Advent of Cyber 2026 - Day 2: Phishing Analysis](labs/tryhackme/2026-12-advent-of-cyber-2026-day-2.md) | Phishing, headers, SPF/DKIM/DMARC |
+| 2026-12 | TryHackMe | [Blue](labs/tryhackme/2026-12-tryhackme-blue.md) | Splunk, Sysmon Event ID 1, Windows Security 4688/7045, Meterpreter |
+| 2026-12 | TryHackMe | [Advent of Cyber 2026 - Day 3: Splunk Basics](labs/tryhackme/2026-12-advent-of-cyber-2026-day-3.md) | Splunk, phishing investigation, stats count by |
 
 ---
 
@@ -130,6 +135,7 @@ Reusable Splunk SPL searches taken from the write-ups (plink.exe tracing, RDP Lo
 | Certification | Status |
 |---|---|
 | CompTIA Security+ (SY0-701) | 📖 In progress |
+| Italian language | B1 certificate |
 
 ## 🎯 Platforms
 
