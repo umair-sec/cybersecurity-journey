@@ -30,3 +30,7 @@ Not stated in the original post.
 ---
 
 *Original post: [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7534369499548798976/) (Days 1 and 2 were covered in the same post)*
+
+![Who's Home? room completed](images/2026-12-02-advent-day-1-completed.jpg)
+
+*Also posted: [LinkedIn, Days 1 & 2 completed](https://www.linkedin.com/feed/update/urn:li:activity:7533992225144340481/)*
