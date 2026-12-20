@@ -27,7 +27,7 @@ Each lab write-up follows the same structure: **Objective â†’ Platform & date â†
 
 ---
 
-## ðŸ“Š Current status (updated 13 December 2026; last weekly log: Week 3, 27 September 2026)
+## ðŸ“Š Current status (updated 20 December 2026; last weekly log: Week 3, 27 September 2026)
 
 | Metric | Progress |
 |--------|----------|
@@ -36,9 +36,9 @@ Each lab write-up follows the same structure: **Objective â†’ Platform & date â†
 | Practice exams | Exam 1 (50 Qs) + Exam 2 (75 Qs) + mistake review |
 | SOC alerts | **14/90** on LetsDefend |
 | LetsDefend | Cyber Kill Chain complete; Phishing Expert complete; Web Attack Investigator path complete (28 October 2026); MITRE ATT&CK in progress |
-| TryHackMe | SOC Level 1 path in progress; latest labs: Advent of Cyber 2026 Days 1-3 and Blue (December 2026), Wireshark: The Basics (27 November 2026) |
+| TryHackMe | SOC Level 1 path in progress; latest labs: MITRE ATT&CK, Advent of Cyber 2026 Days 1-3 and Blue (December 2026), Wireshark: The Basics (27 November 2026) |
 | Anki | **100** cards |
-| Lab write-ups | **53** total (TryHackMe 38, LetsDefend 9, Splunk home lab 3, CyberDefenders 2, notes 1), plus 6 Splunk SPL detections in `detections/` |
+| Lab write-ups | **54** total (TryHackMe 39, LetsDefend 9, Splunk home lab 3, CyberDefenders 2, notes 1), plus 6 Splunk SPL detections in `detections/` |
 
 ---
 
@@ -99,6 +99,7 @@ Each lab write-up follows the same structure: **Objective â†’ Platform & date â†
 | 2026-12 | TryHackMe | [Advent of Cyber 2026 - Day 2: Phishing Analysis](labs/tryhackme/2026-12-advent-of-cyber-2026-day-2.md) | Phishing, headers, SPF/DKIM/DMARC |
 | 2026-12 | TryHackMe | [Blue](labs/tryhackme/2026-12-tryhackme-blue.md) | Splunk, Sysmon Event ID 1, Windows Security 4688/7045, Meterpreter |
 | 2026-12 | TryHackMe | [Advent of Cyber 2026 - Day 3: Splunk Basics](labs/tryhackme/2026-12-advent-of-cyber-2026-day-3.md) | Splunk, phishing investigation, stats count by |
+| 2026-12 | TryHackMe | [MITRE ATT&CK](labs/tryhackme/2026-12-mitre-attack.md) | MITRE ATT&CK, CAR, D3FEND, Caldera |
 
 ---
 
