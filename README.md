@@ -3,7 +3,7 @@
 **Goal:** land my first SOC Analyst (Level 1) role by January 2027  
 **Location:** Finale Ligure, Italy | **Start date:** August 2026
 
-I'm Umair Ahmed, a Junior SOC Analyst in training based in Finale Ligure, Italy, currently preparing for **CompTIA Security+ (SY0-701)** (in preparation, not yet passed). I hold an Italian B1 certificate. This repository documents my 30-week journey in public: hands-on lab write-ups from TryHackMe, LetsDefend and my Splunk home lab, plus weekly progress logs. Tools I work with include Splunk, Elastic, Wireshark, and SIEM / Windows log analysis.
+I'm Umair Ahmed, a Junior SOC Analyst in training based in Finale Ligure, Italy, currently preparing for **CompTIA Security+ (SY0-701)** (in preparation, not yet passed). I hold an Italian A1 certificate. This repository documents my 30-week journey in public: hands-on lab write-ups from TryHackMe, LetsDefend and my Splunk home lab, plus weekly progress logs. Tools I work with include Splunk, Elastic, Wireshark, and SIEM / Windows log analysis.
 
 ---
 
@@ -136,7 +136,7 @@ Reusable Splunk SPL searches taken from the write-ups (plink.exe tracing, RDP Lo
 | Certification | Status |
 |---|---|
 | CompTIA Security+ (SY0-701) | 📖 In progress |
-| Italian language | B1 certificate |
+| Italian language | A1 certificate |
 
 ## 🎯 Platforms
 
