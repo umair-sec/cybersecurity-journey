@@ -36,7 +36,7 @@ Each lab write-up follows the same structure: **Objective â†’ Platform & date â†
 | Practice exams | Exam 1 (50 Qs) + Exam 2 (75 Qs) + mistake review |
 | SOC alerts | **14/90** on LetsDefend |
 | LetsDefend | Cyber Kill Chain complete; Phishing Expert complete; Web Attack Investigator path complete (28 October 2026); MITRE ATT&CK in progress |
-| TryHackMe | SOC Level 1 path in progress; latest labs: MITRE ATT&CK, Advent of Cyber 2026 Days 1-5 and Blue (December 2026), Wireshark: The Basics (27 November 2026) |
+| TryHackMe | SOC Level 1 path in progress; latest labs: MITRE ATT&CK, Summit, Advent of Cyber 2026 Days 1-5 and Blue (December 2026), Wireshark: The Basics (27 November 2026) |
 | Anki | **100** cards |
 | Lab write-ups | **57** total (TryHackMe 42, LetsDefend 9, Splunk home lab 3, CyberDefenders 2, notes 1), plus 6 Splunk SPL detections in `detections/` |
 
