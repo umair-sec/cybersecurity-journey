@@ -1,32 +1,35 @@
-# TryHackMe – Advent of Cyber 2026 – Day 4: /home Alone
+# Advent of Cyber 2026 — Day 4: /home Alone (TryHackMe)
 
-**Platform:** TryHackMe  
-**Date:** December 2026  
-**Room:** Advent of Cyber 2026 – Day 4  
-**Topic:** AI Prompt Injection
+## Objective
+Complete Day 4 of TryHackMe **Advent of Cyber 2026**, "/home Alone": investigate a forgotten Linux machine from a SOC analyst's perspective.
 
-## Overview
+## Platform & date
+- **Platform:** TryHackMe (Advent of Cyber 2026)
+- **Room:** [Advent of Cyber 2026](https://tryhackme.com/adventofcyber26) — Day 4, /home Alone
+- **Date:** December 2026 (LinkedIn post published 23 December 2026; the post does not state a separate completion date)
+- **Topic:** Linux investigation — forgotten assets, unmanaged services, hardcoded secrets
 
-Completed Day 4 of Advent of Cyber 2026, titled "/home Alone".
+## What I did
+An abandoned machine doesn't mean an abandoned security risk. I completed Day 4, /home Alone, investigating a forgotten Linux machine from a SOC analyst's perspective.
 
-This room focused on how AI agents can be manipulated through prompt injection, and how untrusted instructions can influence agent behaviour.
+Key findings and practical activities:
 
-## What I Learned
+- Investigated system information, uptime, memory, and disk usage.
+- Identified an Apache web server that had been running for over a year.
+- Examined Bash scripts and discovered a hardcoded secret.
 
-- How AI agents can be manipulated through prompt injection
-- How untrusted instructions can influence agent behaviour
-- Why the separation between instructions and data matters when designing agent workflows
+As I regularly work with the Linux terminal, most of today's commands were already familiar to me. Nevertheless, this challenge provided a valuable opportunity to reinforce my skills within a SOC investigation scenario.
 
-## Key Takeaway
+## Key takeaway
+Forgotten assets, unmanaged services, and hardcoded secrets can create unnecessary security risks.
 
-As AI becomes more integrated into security operations, prompt injection is becoming an important attack surface to understand and defend against.
+Not every challenge is about learning something new. Sometimes, it's about strengthening what you already know.
 
-## Reflection
+4 days completed — the journey continues!
 
-This was an interesting change of pace from the previous days, shifting the focus from traditional systems to the security of AI-powered tools and workflows.
+## Links
+- Room / challenge: https://tryhackme.com/adventofcyber26
+- Original LinkedIn post: https://www.linkedin.com/feed/update/urn:li:activity:7541633752288944128/
 
-Day 4 completed. On to Day 5.
+Hashtags: #AdventOfCyber2026 #TryHackMe #CyberSecurity #Linux #SOCAnalyst #BlueTeam #LearningInPublic
 
-## Source
-
-Based on my LinkedIn post: https://www.linkedin.com/feed/update/urn:li:activity:7541633752288944128/

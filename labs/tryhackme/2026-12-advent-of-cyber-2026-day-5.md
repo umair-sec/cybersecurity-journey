@@ -1,32 +1,43 @@
-# TryHackMe – Advent of Cyber 2026 – Day 5: Open House
+# Advent of Cyber 2026 — Day 5: Open House (TryHackMe)
 
-**Platform:** TryHackMe  
-**Date:** December 2026  
-**Room:** Advent of Cyber 2026 – Day 5  
-**Topic:** IDOR Vulnerabilities
+## Objective
+Complete Day 5 of TryHackMe **Advent of Cyber 2026**, "Open House": a hands-on OSINT investigation into how publicly available information can become a security risk.
 
-## Overview
+## Platform & date
+- **Platform:** TryHackMe (Advent of Cyber 2026)
+- **Room:** [Open House / OSINT](https://tryhackme.com/room/osint-aoc2026-ux3m6ejgdy) — Day 5
+- **Date:** December 2026 (LinkedIn post published 24 December 2026; the post does not state a separate completion date)
+- **Topic:** OSINT, metadata, information exposure
 
-Completed Day 5 of Advent of Cyber 2026, titled "Open House".
+## What I did
+Not every cyberattack begins with a software vulnerability. Sometimes, it begins with publicly available information.
 
-This room focused on Insecure Direct Object Reference (IDOR) vulnerabilities — a common web application flaw where users can access resources belonging to other users by modifying identifiers in requests.
+Today's hands-on OSINT investigation demonstrated how seemingly harmless pieces of information can collectively create a significant security risk.
 
-## What I Learned
+Using my own Kali Linux environment connected through OpenVPN, I conducted a practical investigation involving:
 
-- How IDOR vulnerabilities arise when access control checks are missing on the server side
-- How modifying identifiers in requests can expose other users' resources
-- Why proper authorisation checks are essential for every request
+- Analysis of publicly accessible website information.
+- Examination of robots.txt and unlinked web content.
+- PDF metadata extraction and analysis using ExifTool.
+- Information correlation across multiple sources.
+- Assessment of information exposure and spear phishing risks.
 
-## Key Takeaway
+## Key security lessons
+- Metadata is an investigative lead, not definitive evidence.
+- robots.txt is not an access control mechanism.
+- Information exposure can create security risks without exploiting a software vulnerability.
+- Metadata sanitization, data minimization, and OSINT auditing are essential defensive practices.
 
-A single missing authorisation check can expose sensitive data, which is why IDOR remains one of the most commonly found vulnerabilities in web applications.
+## SOC Analyst perspective
+This investigation reinforced an important analytical principle: collect evidence, correlate findings, challenge assumptions, and verify before drawing conclusions.
 
-## Reflection
+Cybersecurity is not only about identifying malicious activity — it is also about understanding the information exposure that makes attacks possible.
 
-This was a practical reminder that web security is not only about complex exploits — sometimes a simple change to a request is enough to access data that should never have been exposed.
+Another practical step forward in my journey toward becoming a SOC Analyst.
 
-Day 5 completed. On to Day 6.
+## Links
+- Room: https://tryhackme.com/room/osint-aoc2026-ux3m6ejgdy
+- Original LinkedIn post: https://www.linkedin.com/feed/update/urn:li:activity:7541969347041296384/
 
-## Source
+Hashtags: #TryHackMe #AdventOfCyber #OSINT #SOCAnalyst #CyberSecurity #BlueTeam #DigitalForensics
 
-Based on my LinkedIn post: https://www.linkedin.com/feed/update/urn:li:activity:7541969347041296384/

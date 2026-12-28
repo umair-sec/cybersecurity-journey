@@ -93,14 +93,14 @@ Each lab write-up follows the same structure: **Objective → Platform & date �
 | 2026-11-15 | TryHackMe | [Windows Event Logs (EVTX / XPath)](labs/tryhackme/2026-11-15-windows-event-logs-evtx.md) | Windows Event Logs, EVTX, XPath, PowerShell |
 | 2026-11-17 | TryHackMe | [Unified Kill Chain](labs/tryhackme/2026-11-17-unified-kill-chain.md) | Unified Kill Chain, attack lifecycle, CIA Triad |
 | 2026-11-24 | TryHackMe | [Detecting Web Attacks](labs/tryhackme/2026-11-24-detecting-web-attacks.md) | Web logs, PCAP, SQLi, Hydra, WAF |
-| 2026-11-25 | CyberDefenders | [Web Investigation: SQLi (completed – 9/9)](labs/cyberdefenders/2026-11-25-web-investigation-sqli-home-lab.md) | Wireshark, SQL injection, attack timeline |
+| 2026-11-25 | CyberDefenders | [Web Investigation: SQLi (completed – 9/9)](labs/cyberdefenders/2026-11-25-web-investigation-sqli-home-lab.md) | Wireshark, SQL injection, malicious PHP script, CyberChef |
 | 2026-11-27 | TryHackMe | [Wireshark: The Basics](labs/tryhackme/2026-11-27-wireshark-the-basics.md) | Wireshark, display filters, TCP/HTTP streams |
 | 2026-12 | TryHackMe | [Advent of Cyber 2026 - Day 1: Linux CLI](labs/tryhackme/2026-12-advent-of-cyber-2026-day-1.md) | Linux CLI, permissions, SSH |
 | 2026-12 | TryHackMe | [Advent of Cyber 2026 - Day 2: Phishing Analysis](labs/tryhackme/2026-12-advent-of-cyber-2026-day-2.md) | Phishing, headers, SPF/DKIM/DMARC |
 | 2026-12 | TryHackMe | [Blue](labs/tryhackme/2026-12-tryhackme-blue.md) | Splunk, Sysmon Event ID 1, Windows Security 4688/7045, Meterpreter |
 | 2026-12 | TryHackMe | [Advent of Cyber 2026 - Day 3: Splunk Basics](labs/tryhackme/2026-12-advent-of-cyber-2026-day-3.md) | Splunk, phishing investigation, stats count by |
-| 2026-12 | TryHackMe | [Advent of Cyber 2026 - Day 4: /home Alone](labs/tryhackme/2026-12-advent-of-cyber-2026-day-4.md) | AI prompt injection, untrusted instructions |
-| 2026-12 | TryHackMe | [Advent of Cyber 2026 - Day 5: Open House](labs/tryhackme/2026-12-advent-of-cyber-2026-day-5.md) | IDOR, access control, authorisation checks |
+| 2026-12 | TryHackMe | [Advent of Cyber 2026 - Day 4: /home Alone](labs/tryhackme/2026-12-advent-of-cyber-2026-day-4.md) | Linux investigation, forgotten assets, Apache, hardcoded secret |
+| 2026-12 | TryHackMe | [Advent of Cyber 2026 - Day 5: Open House](labs/tryhackme/2026-12-advent-of-cyber-2026-day-5.md) | OSINT, robots.txt, PDF metadata, ExifTool |
 | 2026-12 | TryHackMe | [MITRE ATT&CK](labs/tryhackme/2026-12-mitre-attack.md) | MITRE ATT&CK, CAR, D3FEND, Caldera |
 |  2026-12 | TryHackMe | [Summit](labs/tryhackme/2026-12-summit.md) | Pyramid of Pain, Sigma, Sysmon, MITRE ATT&CK, C2 beaconing |
 

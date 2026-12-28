@@ -29,6 +29,39 @@ This lab reinforced how important log analysis, packet inspection, and understan
 
 Hashtags: #CyberSecurity #SOCAnalyst #Wireshark #CyberDefenders #BlueTeam #DFIR #LearningInPublic
 
+
+## Completion post (22 December 2026)
+
+From analyzing packets to uncovering a malicious PHP script.
+
+I've been challenging myself to become more independent in cybersecurity investigations, relying on my own reasoning, hypotheses, and evidence.
+
+Today, I completed the CyberDefenders Web Investigation Challenge — 9/9.
+
+Working with a PCAP file in Wireshark, I investigated an attack against a web application and reconstructed key stages of the incident.
+
+What I uncovered:
+
+- SQL injection and database enumeration
+- Exposure of sensitive database information
+- Hidden directory discovery
+- Suspicious authentication attempts
+- A malicious PHP script uploaded by the attacker
+
+The most interesting part? While investigating network connections, I noticed a suspicious HTTP GET request. By examining its path, HTTP headers, and Referer, I was able to identify the malicious script and complete the investigation.
+
+My biggest takeaway: A successful HTTP response doesn't necessarily mean a successful action. Understanding the context behind each request and response is what makes the difference.
+
+This challenge strengthened my analytical thinking, attention to detail, and confidence in conducting independent investigations with limited guidance.
+
+Another step forward on my journey toward becoming a SOC Analyst.
+
+**Tools:** Wireshark & CyberChef
+
+Achievement: https://cyberdefenders.org/blueteam-ctf-challenges/achievements/umairafzalpakis/web-investigation/ (shared in the post as https://lnkd.in/e7SqN6wQ)
+
+Hashtags: #CyberSecurity #SOCAnalyst #CyberDefenders #BlueTeam #NetworkForensics #Wireshark
+
 ---
 🔗 [Original LinkedIn post](https://www.linkedin.com/feed/update/urn:li:activity:7531439803725160448/)
 
